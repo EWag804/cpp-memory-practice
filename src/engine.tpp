@@ -22,7 +22,7 @@ List<T>::List( std::size_t initc ) :
 template<typename T>
 List<T>::List( const std::initializer_list<T>& list ) : 
     size_( list.size() ), 
-    capacity_( list.size() << 2 )
+    capacity_( list.size() << 1 )
 {
     dat_ = malloc_.allocate( capacity_ );
 
